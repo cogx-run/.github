@@ -1,0 +1,19 @@
+{
+  "name": "cogx-run-profile",
+  "version": "0.0.1",
+  "private": true,
+  "description": "cogx-run-profile",
+  "author": "墨七",
+  "type": "module",
+  "scripts": {
+    "clear-dir": "git clean -fdX",
+    "format": "oxfmt --write .",
+  },
+  "dependencies": {
+    "oxfmt": "^0.81.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "bun": ">=1.4"
+  }
+}

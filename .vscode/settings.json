@@ -1,0 +1,26 @@
+{
+  // 文件嵌套
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.patterns": {
+    ".gitignore": ".gitattributes, .gitmodules, .stignore, .nomedia, LICENSE",
+    "README.md": "*.md",
+    "package.json": "*.json, *.lock, *.toml, .env, *config.ts, eslint*, .prettier*"
+  },
+  // 隐藏文件
+  "files.exclude": {
+    // ".vscode": true,
+    // "node_modules": true,
+    // ".obsidian": true
+  },
+  // 通用编辑器设置
+  "files.eol": "\n",
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "oxc.oxc-vscode",
+  "editor.tabSize": 2,
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit"
+  },
+  "cSpell.words": ["Coglet", "cogw", "cogx", "tauri", "Trae", "Weblet"]
+}

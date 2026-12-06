@@ -8,3 +8,6 @@
 .idea/
 .cache
 .eslintcache
+bun.lock
+node_modules/
+dist/
